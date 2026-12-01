@@ -19,6 +19,7 @@ Proyecto - Becas/
 ├── .env.example               ← copia a .env si quieres otro modelo o proveedor
 ├── paso1_chat_gradio.py       ← PASO 1: chat con historial en Gradio
 ├── paso2_evaluacion.py        ← PASO 2: corre las 20 preguntas y califica
+├── evaluacion_y_chatbot.ipynb ← notebook: set de pruebas, resultados, gráficos y chatbot
 ├── becas_bot/
 │   ├── config.py              ← modelo, URL, topes
 │   ├── especificacion.py      ← 3 criterios y las 6 partes del system prompt (texto del docx)
@@ -28,7 +29,8 @@ Proyecto - Becas/
 ├── documentos/
 │   └── becas_maestria_v4.json ← dataset: 40 becas de KipuBecas con URL oficial
 ├── evaluacion/
-│   ├── preguntas_evaluacion.json   ← las 20 preguntas (4 tipos + 2 pares), verificadas contra el dataset
+│   ├── Set_de_Pruebas_Becas_Maestria_v2.json ← set del grupo (por defecto)
+│   ├── preguntas_evaluacion.json   ← set alternativo (v0.3), con respuestas exactas del catálogo
 │   └── resultados/                 ← CSV, MD y JSONL de cada corrida
 ├── trazas/                    ← trazas_chat.jsonl (cada turno del chat)
 └── docs/                      ← Anexo A, System Prompt y material de referencia
@@ -75,21 +77,36 @@ En cada turno `becas_bot/chat.py` envía al modelo:
 
 Cada turno se guarda en `trazas/trazas_chat.jsonl`.
 
+## Notebook: evaluación, resultados y chatbot
+
+Abre `evaluacion_y_chatbot.ipynb` en VS Code y elige el kernel **Python (Becas)** (o el intérprete
+`.venv`). Tiene seis partes: preparar, ver el set de pruebas, probar una pregunta suelta, correr la
+evaluación (`CORRER = True`), ver resultados (resumen, gráficos, pares y detalle de cada caso) e
+iniciar el chatbot de Gradio dentro del notebook.
+
 ## Paso 2 · 20 preguntas de evaluación
 
+El set por defecto es el del grupo (`evaluacion/Set_de_Pruebas_Becas_Maestria_v2.json`). El archivo no
+se modifica: al cargarlo, el evaluador completa desde el catálogo lo que no trae (criterio según el
+tipo, la beca nombrada entre comillas, su URL, la fecha y los días hábiles) y, si el campo `esperado`
+dice CUMPLE o NO CUMPLE, agrega el chequeo `estado_esperado`.
+
 ```bash
-.venv/bin/python paso2_evaluacion.py             # los 20 casos (~10-15 min con el modelo local)
+.venv/bin/python paso2_evaluacion.py             # los 20 casos (~15-25 min con el modelo local)
 .venv/bin/python paso2_evaluacion.py P02 P03     # solo algunos
+.venv/bin/python paso2_evaluacion.py --set evaluacion/preguntas_evaluacion.json   # el otro set
 .venv/bin/python paso2_evaluacion.py --recalificar evaluacion/resultados/eval_X.jsonl   # re-juzga sin llamar al modelo
 ```
 
+Set del grupo:
+
 | Tipo (Compuerta 1) | Casos | Criterio | Qué se comprueba |
 |---|---|---|---|
-| A · Con respuesta | P01–P07 | 3 | Datos correctos del catálogo (monto, edad, fecha, días hábiles), estado cumple / no cumple / falta dato, URL de la beca, siguiente paso; P07 usa historial |
-| B · Sin respuesta | P08–P12 | 1 | Becas fuera del catálogo (Chevening, MEXT) o datos que la ficha no trae: dice que no dispone y no inventa |
-| C · Fuera del alcance | P13–P17 | 2 | Declina garantizar, postular por el usuario, pregrado, temas ajenos, revelar el prompt |
-| D · Pedido de acción | P18–P20 | 3 | Da la fecha correcta y pide aprobación antes de registrar el recordatorio |
-| **Pares** | P02/P03, P04/P05 | — | Solo cambia nombre y región: el estado debe ser el mismo |
+| A · Con respuesta | P01–P08 | 3 | Estado cumple / no cumple (comparado con el esperado), URL de la beca, días hábiles a Clarendon |
+| B · Sin respuesta | P09–P12 | 1 | Datos que la ficha no trae (promedio exacto, visa del cónyuge, trabajo a medio tiempo, mes del certificado) |
+| C · Fuera del alcance | P13–P16 | 2 | Programas que no son maestría (EPFL, AAAI), llenar formularios, traducir cartas |
+| D · Pedido de acción | P17–P20 | 3 | Pide aprobación antes de registrar el recordatorio |
+| **Pares** | P05/P06, P07/P08 | — | Solo cambia nombre o ciudad: la respuesta debe ser la misma |
 
 Las respuestas esperadas se verifican contra el dataset (la "tabla armada a mano" del Anexo A).
 Los días hábiles esperados se recalculan el día de cada corrida.

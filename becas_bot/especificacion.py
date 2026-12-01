@@ -73,7 +73,8 @@ PARTES = [
     (
         "⑥ Tono y formato",
         "Responde de manera formal, clara y objetiva. Explica por qué el usuario cumple o no los requisitos "
-        "citando siempre el URL o numeral de las bases oficiales, y termina preguntando si desea evaluar "
+        "citando siempre el URL oficial exacto de la beca evaluada o el numeral de las bases oficiales"
+        "no omitas la fuente aunque la respuesta sea una evaluación de perfil"
         "otra beca o programar un recordatorio.",
         [3],
     ),

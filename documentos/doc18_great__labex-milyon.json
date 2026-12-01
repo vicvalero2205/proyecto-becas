@@ -1,0 +1,47 @@
+[
+  {
+    "organizacion": "UK FOREIGN, COMMONWEALTH AND DEVELOPMENT OFFICE (FCDO)",
+    "titulo": "GREAT Scholarships",
+    "descripcion_corta": "Beca del British Council y la campaña GREAT Britain para estudiantes internacionales que desean cursar una maestría de un año en Reino Unido.",
+    "fecha_limite_tarjeta": "1 ene 2027",
+    "estado": "Próximamente",
+    "url_detalle": null,
+    "error_detalle": "RuntimeError('no se encontró una tarjeta con el mismo título')"
+  },
+  {
+    "organizacion": "ÉCOLE NORMALE SUPÉRIEURE DE LYON",
+    "titulo": "Labex MILYON Master Scholarships",
+    "descripcion_corta": "Beca de excelencia para estudiantes internacionales que desean cursar programas de máster en matemáticas, informática, machine learning, estadística y áreas relacionadas dentro del ecosistema académic",
+    "fecha_limite_tarjeta": "10 ene 2027",
+    "estado": "Próximamente",
+    "url_detalle": "https://www.kipubecas.com/beca/a7866764-e3a3-4b8f-96d7-fe002e391892",
+    "id_beca": "a7866764-e3a3-4b8f-96d7-fe002e391892",
+    "url_oficial": "https://milyon.universite-lyon.fr/scholarships-125339.kjsp",
+    "texto_enlace_oficial": "Ir al sitio oficial →",
+    "url_oficial_origen": "enlace",
+    "otros_enlaces": [],
+    "detalle_texto": "Volver\n\nÉCOLE NORMALE SUPÉRIEURE DE LYON\n\nLabex MILYON Master Scholarships\nPróximamente\n📅 Fecha fija\n\nFecha proyectada, aún no confirmada por KipuBecas\n\n¿Cómo funciona el estado de esta beca?\n\nGuarda esta beca y lleva un registro de tu aplicación\n\nIniciar sesión\nCrear cuenta\nIr al sitio oficial →\nInformación general\n📅\n\nFECHA LÍMITE\n\n10 de enero de 2027\n\n💰\n\nFINANCIAMIENTO\n\nHasta €1,000/mes durante 10 meses (€10,000 por año académico) para estudiantes internacionales admitidos en programas de máster vinculados a matemáticas, informática, IA, ciencia de datos y disciplinas afines.\n\n🎓\n\nNIVEL DE ESTUDIO\n\nMaestría\n\n📚\n\nÁREA DE ESTUDIO\n\nIngeniería y Tecnología, Ciencias Naturales\n\n🏷️\n\nTIPO DE BECA\n\nMaestría completa\n\n🛡️\n\nCOBERTURA / BENEFICIOS\n\nMatrícula (Tuition), Estipendio Mensual\n\n🗣️\n\nIDIOMA REQUERIDO\n\nInglés, Francés\n\n💼\n\nEXPERIENCIA LABORAL\n\nNo requerida\n\n⚠️ La información puede estar sujeta a cambios. Verifica siempre los requisitos, beneficios y fechas límite en la fuente oficial.\n\nDescripción\n\nBeca de excelencia para estudiantes internacionales que desean cursar programas de máster en matemáticas, informática, machine learning, estadística y áreas relacionadas dentro del ecosistema académic\n\nRequisitos\n\nCargando requisitos…\n",
+    "organizacion_detalle": "ÉCOLE NORMALE SUPÉRIEURE DE LYON",
+    "titulo_detalle": "Labex MILYON Master Scholarships",
+    "fecha_proyectada": true,
+    "fecha_limite": "10 de enero de 2027",
+    "financiamiento": "Hasta €1,000/mes durante 10 meses (€10,000 por año académico) para estudiantes internacionales admitidos en programas de máster vinculados a matemáticas, informática, IA, ciencia de datos y disciplinas afines.",
+    "nivel_de_estudio": [
+      "Maestría"
+    ],
+    "area_de_estudio": [
+      "Ingeniería y Tecnología",
+      "Ciencias Naturales"
+    ],
+    "tipo_de_beca": "Maestría completa",
+    "cobertura_beneficios": [
+      "Matrícula (Tuition)",
+      "Estipendio Mensual"
+    ],
+    "idioma_requerido": "Inglés, Francés",
+    "experiencia_laboral": "No requerida",
+    "descripcion": "Beca de excelencia para estudiantes internacionales que desean cursar programas de máster en matemáticas, informática, machine learning, estadística y áreas relacionadas dentro del ecosistema académic",
+    "requisitos": "Cargando requisitos…",
+    "fecha_limite_iso": "2027-01-10"
+  }
+]

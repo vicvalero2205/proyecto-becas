@@ -1,0 +1,51 @@
+[
+  {
+    "organizacion": "CERN",
+    "titulo": "CERN Summer Student Programme 2026",
+    "descripcion_corta": "Programa internacional de verano en física, ingeniería, computación y matemáticas con trabajo práctico en CERN en Suiza.",
+    "fecha_limite_tarjeta": "26 ene 2027",
+    "estado": "Próximamente",
+    "url_detalle": null,
+    "error_detalle": "RuntimeError('no se encontró una tarjeta con el mismo título')"
+  },
+  {
+    "organizacion": "KTH ROYAL INSTITUTE OF TECHNOLOGY",
+    "titulo": "Robotics, Perception and Learning Summer School 2026",
+    "descripcion_corta": "Escuela intensiva sobre robótica, percepción, control e inteligencia artificial incorporada, desarrollada en Stockholm, Sweden durante la edición 2026. Tarifa o costo publicado: No fee.",
+    "fecha_limite_tarjeta": "8 feb 2027",
+    "estado": "Ciclo cerrado",
+    "url_detalle": "https://www.kipubecas.com/beca/916ce0af-dc13-4120-ba90-a2bf6e2e06ee",
+    "id_beca": "916ce0af-dc13-4120-ba90-a2bf6e2e06ee",
+    "url_oficial": "https://summer-school.rpl.eecs.kth.se/",
+    "texto_enlace_oficial": "Ir al sitio oficial →",
+    "url_oficial_origen": "enlace",
+    "otros_enlaces": [],
+    "detalle_texto": "Volver\n\nKTH ROYAL INSTITUTE OF TECHNOLOGY\n\nRobotics, Perception and Learning Summer School 2026\nCiclo cerrado\n📅 Fecha fija\n\nFecha proyectada, aún no confirmada por KipuBecas\n\n¿Cómo funciona el estado de esta beca?\n\nGuarda esta beca y lleva un registro de tu aplicación\n\nIniciar sesión\nCrear cuenta\nIr al sitio oficial →\nInformación general\n📅\n\nFECHA LÍMITE\n\n8 de febrero de 2027\n\n💰\n\nFINANCIAMIENTO\n\nTarifa o costo publicado: No fee.\n\n🎓\n\nNIVEL DE ESTUDIO\n\nMaestría / Doctorado / Postdoctorado\n\n📚\n\nÁREA DE ESTUDIO\n\nIngeniería y Tecnología\n\n🏷️\n\nTIPO DE BECA\n\nSummer School\n\n✈️\n\nPAÍS DE DESTINO\n\nSuecia\n\n🗣️\n\nIDIOMA REQUERIDO\n\nInglés\n\n💼\n\nEXPERIENCIA LABORAL\n\nNo requerida\n\n⚠️ La información puede estar sujeta a cambios. Verifica siempre los requisitos, beneficios y fechas límite en la fuente oficial.\n\nDescripción\n\nEscuela intensiva sobre robótica, percepción, control e inteligencia artificial incorporada, desarrollada en Stockholm, Sweden durante la edición 2026. Tarifa o costo publicado: No fee.\n\nRequisitos\n\nDescripción\n\nRobotics, Perception and Learning Summer School 2026 fue una escuela intensiva de formación e intercambio académico sobre robótica, percepción, control e inteligencia artificial incorporada. La organización principal registrada es KTH Royal Institute of Technology.\n\nBENEFICIOS\n\nTarifa o costo publicado: No fee.\n\nREQUISITOS\n\nLos requisitos académicos específicos, conocimientos previos y criterios de selección deben consultarse en la página oficial de la edición. La página oficial no especificó una restricción de nacionalidad suficientemente precisa para codificar países elegibles.\n\nDOCUMENTOS REQUERIDOS\n\nNo especificado.\n\nDURACIÓN\n\n21 - 26 June 2026. Modalidad presencial. Lugar: Stockholm, Sweden.\n\nÁREAS DE INVESTIGACIÓN\n\nRobótica, percepción, control e inteligencia artificial incorporada.\n\nINFORMACIÓN ADICIONAL\n\nFecha límite oficial: 2026-02-08. Estado al 1 de agosto de 2026: Cerrada. La información de futuras ediciones debe volver a verificarse antes de reabrir el registro. Fuente oficial: https://summer-school.rpl.eecs.kth.se/\n",
+    "organizacion_detalle": "KTH ROYAL INSTITUTE OF TECHNOLOGY",
+    "titulo_detalle": "Robotics, Perception and Learning Summer School 2026",
+    "fecha_proyectada": true,
+    "fecha_limite": "8 de febrero de 2027",
+    "financiamiento": "Tarifa o costo publicado: No fee.",
+    "nivel_de_estudio": [
+      "Maestría",
+      "Doctorado",
+      "Postdoctorado"
+    ],
+    "area_de_estudio": [
+      "Ingeniería y Tecnología"
+    ],
+    "tipo_de_beca": "Summer School",
+    "pais_de_destino": "Suecia",
+    "idioma_requerido": "Inglés",
+    "experiencia_laboral": "No requerida",
+    "descripcion": "Escuela intensiva sobre robótica, percepción, control e inteligencia artificial incorporada, desarrollada en Stockholm, Sweden durante la edición 2026. Tarifa o costo publicado: No fee.",
+    "descripcion_larga": "Robotics, Perception and Learning Summer School 2026 fue una escuela intensiva de formación e intercambio académico sobre robótica, percepción, control e inteligencia artificial incorporada. La organización principal registrada es KTH Royal Institute of Technology.",
+    "beneficios": "Tarifa o costo publicado: No fee.",
+    "requisitos": "Los requisitos académicos específicos, conocimientos previos y criterios de selección deben consultarse en la página oficial de la edición. La página oficial no especificó una restricción de nacionalidad suficientemente precisa para codificar países elegibles.",
+    "documentos_requeridos": "No especificado.",
+    "duracion": "21 - 26 June 2026. Modalidad presencial. Lugar: Stockholm, Sweden.",
+    "areas_de_investigacion": "Robótica, percepción, control e inteligencia artificial incorporada.",
+    "informacion_adicional": "Fecha límite oficial: 2026-02-08. Estado al 1 de agosto de 2026: Cerrada. La información de futuras ediciones debe volver a verificarse antes de reabrir el registro. Fuente oficial: https://summer-school.rpl.eecs.kth.se/",
+    "fecha_limite_iso": "2027-02-08"
+  }
+]
